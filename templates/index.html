@@ -1,29 +1,186 @@
-{% extends "base.html" %}
-
-{% block content %}
+{% extends "base1.html" %} {% block content %}
+<!-- Hero Section -->
 <div class="hero">
-    <div class="hero-content">
-        <h1>6G Vehicle Communication Simulator</h1>
-        <p>Experience the future of vehicle-to-everything (V2X) communication with our advanced 6G simulation platform</p>
-        <div class="hero-buttons">
-            <a href="{{ url_for('login') }}" class="btn btn-primary">Get Started</a>
-            <a href="{{ url_for('register') }}" class="btn btn-secondary">Learn More</a>
-        </div>
+  <div class="hero-content">
+    <div class="hero-icon">🚗</div>
+    <h1>Sanchar AI</h1>
+    <p class="hero-subtitle">Next-Generation Smart Traffic Management</p>
+    <p>
+      AI-powered traffic monitoring with real-time detection, 3D visualization,
+      emergency routing & intelligent predictions —
+      <span style="color: var(--accent-success); font-weight: 600"
+        >100% Open Source</span
+      >
+    </p>
+
+    <div class="hero-buttons">
+      <a href="{{ url_for('login') }}" class="btn btn-primary"
+        >🚀 Get Started Free</a
+      >
+      <a href="#features" class="btn btn-secondary">📖 Explore Features</a>
     </div>
+
+    <div class="hero-badges">
+      <div class="badge-item"><span>✨</span> No API Keys Required</div>
+      <div class="badge-item"><span>🌍</span> 3D Globe Visualization</div>
+      <div class="badge-item"><span>🤖</span> YOLOv5 AI Detection</div>
+    </div>
+  </div>
 </div>
 
-<div class="features">
-    <div class="feature">
-        <h3>V2V Communication</h3>
-        <p>Vehicle-to-Vehicle communication for collision avoidance and cooperative driving</p>
+<!-- Features Section -->
+<div class="features" id="features">
+  <div style="grid-column: 1 / -1; text-align: center; margin-bottom: 2rem">
+    <span class="badge badge-info">✨ POWERFUL FEATURES</span>
+    <h2 style="margin-top: 1rem; font-size: 2.5rem; font-weight: 800">
+      Everything You Need for Smart Traffic
+    </h2>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto">
+      Comprehensive tools for traffic management, emergency response, and
+      infrastructure monitoring
+    </p>
+  </div>
+
+  <!-- Feature Cards -->
+  <div class="feature">
+    <div class="feature-icon">🌍</div>
+    <h3>2D/3D Interactive Maps</h3>
+    <p>
+      Switch seamlessly between Leaflet 2D maps and stunning CesiumJS 3D Globe —
+      like Google Earth, but completely free and open source!
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="feature-icon">🚨</div>
+    <h3>Emergency Response</h3>
+    <p>
+      OSRM-powered optimal routing for ambulances, fire trucks & police.
+      Real-time ETA tracking with traffic-aware navigation.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="feature-icon">🤖</div>
+    <h3>AI Detection Engine</h3>
+    <p>
+      YOLOv5 computer vision for real-time pothole and accident detection from
+      live camera feeds or uploaded videos.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="feature-icon">🏢</div>
+    <h3>3D Building Visualization</h3>
+    <p>
+      Explore cities with realistic 3D building models powered by Cesium OSM
+      Buildings — adds immersive context to your maps.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="feature-icon">📍</div>
+    <h3>Smart Geolocation</h3>
+    <p>
+      Nominatim-powered geocoding with address lookup, reverse geocoding, and
+      find nearby hospitals & emergency services.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="feature-icon">🌓</div>
+    <h3>Modern Dark/Light UI</h3>
+    <p>
+      Beautiful glassmorphism design with seamless theme switching. Maps
+      automatically adapt to your preferred theme.
+    </p>
+  </div>
+</div>
+
+<!-- Stats Section -->
+<div class="stats-section">
+  <div class="stats-grid" style="max-width: 1200px; margin: 0 auto">
+    <div class="stat-item">
+      <h4>Open Source</h4>
+      <p>100%</p>
     </div>
-    <div class="feature">
-        <h3>V2I Communication</h3>
-        <p>Vehicle-to-Infrastructure communication with traffic signals and roadside units</p>
+    <div class="stat-item">
+      <h4>API Keys Required</h4>
+      <p>0</p>
     </div>
-    <!-- <div class="feature">
-        <h3>V2X Communication</h3>
-        <p>Vehicle-to-Everything communication including pedestrians and IoT devices</p>
-    </div> -->
+    <div class="stat-item">
+      <h4>Map Views</h4>
+      <p>2D+3D</p>
+    </div>
+    <div class="stat-item">
+      <h4>YOLOv5 Detection</h4>
+      <p>AI</p>
+    </div>
+  </div>
+</div>
+
+<!-- Capabilities Section -->
+<div class="dashboard">
+  <div class="text-center mb-4">
+    <span class="badge badge-success">🛠️ SYSTEM CAPABILITIES</span>
+    <h2 style="margin-top: 1rem; font-size: 2.5rem; font-weight: 800">
+      Full-Stack Traffic Solution
+    </h2>
+  </div>
+
+  <div class="dashboard-cards">
+    <div class="card">
+      <h3><span>🌍</span> Map Technology</h3>
+      <ul>
+        <li>2D Maps (Leaflet + OpenStreetMap)</li>
+        <li>3D Globe (CesiumJS)</li>
+        <li>3D Buildings visualization</li>
+        <li>Theme-aware map styles</li>
+        <li>OSRM routing engine</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><span>🚑</span> Emergency Features</h3>
+      <ul>
+        <li>Vehicle registration & tracking</li>
+        <li>Optimal route calculation</li>
+        <li>Real-time ETA updates</li>
+        <li>Journey completion tracking</li>
+        <li>Multiple vehicle types</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><span>🔍</span> Detection System</h3>
+      <ul>
+        <li>YOLOv5-based detection</li>
+        <li>Live camera feed analysis</li>
+        <li>Video upload processing</li>
+        <li>Confidence scoring</li>
+        <li>Automatic complaint filing</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- CTA Section -->
+<div class="cta-section">
+  <h2>Ready to Transform Traffic Management?</h2>
+  <p>
+    Get started in minutes with zero configuration. No API keys, no credit cards
+    — just pure open-source power.
+  </p>
+  <div class="hero-buttons">
+    <a
+      href="{{ url_for('register') }}"
+      class="btn btn-primary"
+      style="background: white; color: var(--accent-primary)"
+      >🚀 Create Free Account</a
+    >
+    <a href="{{ url_for('login') }}" class="btn btn-secondary"
+      >Already have an account? Login</a
+    >
+  </div>
 </div>
 {% endblock %}
