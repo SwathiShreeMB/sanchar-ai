@@ -374,7 +374,7 @@ body {
 
 .btn-primary {
   background: white;
-  color: var(--accent-primary);
+  color: white;
   box-shadow: var(--shadow-md);
 }
 
@@ -773,6 +773,7 @@ body {
   color: var(--text-primary);
   font-size: 0.875rem;
 }
+
 
 .form-control {
   width: 100%;
@@ -1241,7 +1242,7 @@ tr:last-child td {
 .gradient-text {
   background: var(--gradient-primary);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: white;
   background-clip: text;
 }
 
